@@ -1,3 +1,5 @@
+Paper: Towards Scalable Unpaired Virtual Try-On via Patch-Routed Spatially-Adaptive GAN ([Link](https://api.nva.unit.no/publication/0198cc7390ae-7344fc1d-154f-45f3-8790-6c38ca553c65))
+
 # Towards Scalable Unpaired Virtual Try-On via Patch-Routed Spatially-Adaptive GAN
 Official code for NeurIPS 2021 paper "Towards Scalable Unpaired Virtual Try-On via Patch-Routed Spatially-Adaptive GAN"
 
